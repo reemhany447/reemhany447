@@ -28,19 +28,22 @@ public:
 
     vector<string> programming_languages = {
         "C++",
-        "Python"
+        "Python",
+        "Java"
     };
 
     vector<string> interests = {
         "Artificial Intelligence",
         "Machine Learning",
         "Problem Solving",
-        "Programming"
+        "Programming",
+        "Frontend"
     };
 
     vector<string> tools = {
         "Git",
         "GitHub",
-        "VS Code"
+        "VS Code",
+        "MySQL Workbench"
     };
 };
